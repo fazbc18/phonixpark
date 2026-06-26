@@ -1,0 +1,6 @@
+{
+  "name": "Phonix Park",
+  "description": "An interactive, dyslexia-friendly UK English phonics learning app for primary school students featuring all 44 sounds, audio controls, and engaging matching games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
